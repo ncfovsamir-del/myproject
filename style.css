@@ -1,22 +1,78 @@
-body {
-    font-family: Arial, sans-serif;
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
     margin: 0;
     padding: 0;
-    background-color: #f0f0f0;
-    color: #333;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
 
-header, footer {
-    background-color: #0077cc;
-    color: white;
+body {
+    background: linear-gradient(120deg, #4c7cff, #4cd3ff);
+    color: #fff;
+}
+
+/* HEADER */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero p {
+    margin: 15px 0 25px;
+    font-size: 18px;
+}
+
+.btn {
+    background: #fff;
+    color: #4c7cff;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e2e2e2;
+}
+
+/* MAIN SECTIONS */
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.card {
+    background: #ffffff22;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(8px);
+    transition: transform 0.25s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
     text-align: center;
     padding: 20px;
+    opacity: 0.8;
+    font-size: 14px;
 }
 
-main {
-    padding: 20px;
-}
-
-h1, h2 {
-    margin: 0 0 10px 0;
-}
